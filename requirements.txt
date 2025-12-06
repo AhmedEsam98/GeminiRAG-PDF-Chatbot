@@ -1,0 +1,11 @@
+langchain==0.0.350
+langchain-community==0.0.9
+chromadb==0.4.22
+sentence-transformers==2.2.2
+huggingface-hub==0.23.0
+transformers==4.40.0
+pdfminer.six==20231228
+streamlit
+python-dotenv
+google-generativeai
+requests
